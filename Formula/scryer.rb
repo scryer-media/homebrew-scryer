@@ -1,7 +1,7 @@
 class Scryer < Formula
   desc "Self-hosted media acquisition and management platform"
   homepage "https://github.com/scryer-media/scryer"
-  version "0.23.2"
+  version "0.23.3"
   license "MIT"
 
   def install_support_files
@@ -31,25 +31,25 @@ class Scryer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/scryer-media/scryer/releases/download/scryer-v0.23.2/scryer-darwin-arm64-portable.tar.gz"
-      sha256 "9550084cb3803b76d2e54527e234607403e22b54ae5a9b6ee8d9078e115cc834"
+      url "https://github.com/scryer-media/scryer/releases/download/scryer-v0.23.3/scryer-darwin-arm64-portable.tar.gz"
+      sha256 "2e949b1e14b979fba3075bcc4f85143f3a9aecdd64dabdecc39e68d53135afb2"
     end
 
     on_intel do
-      url "https://github.com/scryer-media/scryer/releases/download/scryer-v0.23.2/scryer-darwin-x86_64-portable.tar.gz"
-      sha256 "774c183ea901691bd2fd6defcdfe8449b7c74cf4fe56ede6cf82e8d9fe4f1cc2"
+      url "https://github.com/scryer-media/scryer/releases/download/scryer-v0.23.3/scryer-darwin-x86_64-portable.tar.gz"
+      sha256 "e407cf420c7a0d1747810acd5708cab25a1fb6ea9ee317c746d4098336d92fcd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/scryer-media/scryer/releases/download/scryer-v0.23.2/scryer-linux-arm64-portable.tar.gz"
-      sha256 "d1ae1cea5c0b3244bf989504aeea0ef6dcc7211fd2f010f56d154c924b06536d"
+      url "https://github.com/scryer-media/scryer/releases/download/scryer-v0.23.3/scryer-linux-arm64-portable.tar.gz"
+      sha256 "a8690c2f32bcc1e908853fe85f5aae2446c3196e30fc35fc6c02a3a66fd58761"
     end
 
     on_intel do
-      url "https://github.com/scryer-media/scryer/releases/download/scryer-v0.23.2/scryer-linux-x86_64-portable.tar.gz"
-      sha256 "db81d6aa45af8ee08f6b7d18f952372a64000e24e7e810438a4c14ac253cde77"
+      url "https://github.com/scryer-media/scryer/releases/download/scryer-v0.23.3/scryer-linux-x86_64-portable.tar.gz"
+      sha256 "7d6509859e80a0eadd55eeacac9378ac4a555cfd89f7ef7073acac1d61161f0d"
     end
   end
 
